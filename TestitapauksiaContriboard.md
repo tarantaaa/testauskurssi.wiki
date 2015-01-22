@@ -22,7 +22,8 @@ Contriboardista muutamia testejä, joissa 10 askelta
 
 •Pre State: <br>
 •Käyttäjä on kirjautunut sisään Contriboardiin. <br>
-•<br>
+•Käyttäjä on luonut uuden taulun -Testitaulu. <br>
+•Internet-selaimena Firefox Mozilla 35.0. <br>
 
 •Test Case Steps:<br>
 •1. Open drum kit player application <br>
