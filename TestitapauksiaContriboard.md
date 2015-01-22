@@ -14,7 +14,7 @@ Contriboardista muutamia testejä, joissa 10 askelta
 •Test Case Id: 001<br>
 •Test Case owner/writer: Tarleena Marttila<br>
 •Date 22.1.2015<br>
-•comments <br>
+•Perustoiminnallisuuden testausta. <br>
 
 •Useamma tiketin luominen. <br>
 •Testi suoritetaan käyttäen Firefox Mozilla 35.0 internet-selainta.<br>
