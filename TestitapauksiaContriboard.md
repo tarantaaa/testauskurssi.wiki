@@ -11,31 +11,31 @@ Contriboardista muutamia testejä, joissa 10 askelta
 
 ***
 •Test Case Name: <br>
-•Test Case Id:
-•Test Case owner/writer:
-•Date
-•comments
+•Test Case Id: <br>
+•Test Case owner/writer: <br>
+•Date <br>
+•comments <br>
 
-•Verify drum track player pause mode functionality.
-•Do this with IFDK software release X and playing song ”Show must go on by Freddy Mercury”
-•Test should be done using android emulator environment and using your hands, ears and eyes”
+•Verify drum track player pause mode functionality. <br>
+•Do this with IFDK software release X and playing song ”Show must go on by Freddy Mercury” <br>
+•Test should be done using android emulator environment and using your hands, ears and eyes” <br>
 
-•Pre State:
-•Android emulator is running
-•Release X is installed on emulator
+•Pre State: <br>
+•Android emulator is running <br>
+•Release X is installed on emulator <br>
 
-•Test Case Steps:
-•1. Open drum kit player application
-•2. Select song ”Show must go on”
-•3. Start to play
-•4. Press Pause and check song is paused
-•5. Check memory usage from system application
-•6. Press Play
-•7. jump to 4 several time (<10)
-•8. Listen song to the end
-•9. Exit player using ”exit button”
+•Test Case Steps:<br>
+•1. Open drum kit player application <br>
+•2. Select song ”Show must go on”<br>
+•3. Start to play<br>
+•4. Press Pause and check song is paused <br>
+•5. Check memory usage from system application <br>
+•6. Press Play<br>
+•7. jump to 4 several time (<10) <br>
+•8. Listen song to the end<br>
+•9. Exit player using ”exit button”<br>
 
-•End State:
-•IFDK Kit in main screen mode
+•End State:<br>
+•IFDK Kit in main screen mode<br>
 
-•If Pause is working result is PASS. If Pause mode failed result is FAIL
+•If Pause is working result is PASS. If Pause mode failed result is FAIL<br>
