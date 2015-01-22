@@ -27,16 +27,16 @@ Contriboardista muutamia testejä, joissa 10 askelta
 •Internet-selaimena Firefox Mozilla 35.0. <br>
 
 •Test Case Steps:<br>
-•1. Valitse _Create ticket_ luodaksesi uusi tiketti. <br>
-•2. Valitse taustaväriksi sininen ja kirjoita _Add a heading_ -kenttään "Lappu 1"<br>
-•3. Luo tiketti valitsemalla _Create_. <br>
-•4. Valitse _Create ticket_ luodaksesi toinen tiketti.<br>
-•5. Valitse taustaväriksi sininen ja kirjoita _Add a heading_ -kenttään "Lappu 2" <br>
-•6. Luo tiketti valitsemalla _Create_. <br>
-•7. Valitse _Create ticket_ luodaksesi kolmas tiketti.<br>
-•8. Valitse taustaväriksi sininen ja kirjoita _Add a heading_ -kenttään "Lappu 3" <br>
-•9. Luo tiketti valitsemalla _Create_.<br>
-•10. Poistu taulusta valitsemalla _Boards_. <br>
+1. Valitse _Create ticket_ luodaksesi uusi tiketti. <br>
+2. Valitse taustaväriksi sininen ja kirjoita _Add a heading_ -kenttään "Lappu 1"<br>
+3. Luo tiketti valitsemalla _Create_. <br>
+4. Valitse _Create ticket_ luodaksesi toinen tiketti.<br>
+5. Valitse taustaväriksi sininen ja kirjoita _Add a heading_ -kenttään "Lappu 2" <br>
+6. Luo tiketti valitsemalla _Create_. <br>
+7. Valitse _Create ticket_ luodaksesi kolmas tiketti.<br>
+8. Valitse taustaväriksi sininen ja kirjoita _Add a heading_ -kenttään "Lappu 3" <br>
+9. Luo tiketti valitsemalla _Create_.<br>
+10. Poistu taulusta valitsemalla _Boards_. <br>
 
 •End State:<br>
 •IFDK Kit in main screen mode<br>
