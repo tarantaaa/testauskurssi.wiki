@@ -16,21 +16,22 @@ Contriboardista muutamia testejä, joissa 10 askelta
 •Date 22.1.2015<br>
 •comments <br>
 
-•Verify drum track player pause mode functionality. <br>
-•Do this with IFDK software release X and playing song ”Show must go on by Freddy Mercury” <br>
-•Test should be done using android emulator environment and using your hands, ears and eyes” <br>
+•Tikettien asettaminen päällekkäiseen slottiin tauluun. <br>
+•Testi suoritetaan käyttäen Firefox Mozilla 35.0 internet-selainta.<br>
 
 •Pre State: <br>
 •Käyttäjä on kirjautunut sisään Contriboardiin. <br>
 •Käyttäjä on luonut uuden taulun -Testitaulu. <br>
+•Käyttäjä on siirtynyt tarkastelemaan Testitaulu-taulua. <br>
+•Contriboardin kielivalintana englanti. <br>
 •Internet-selaimena Firefox Mozilla 35.0. <br>
 
 •Test Case Steps:<br>
-•1. Open drum kit player application <br>
-•2. Select song ”Show must go on”<br>
-•3. Start to play<br>
-•4. Press Pause and check song is paused <br>
-•5. Check memory usage from system application <br>
+•1. Valitse _Create ticket_ luodaksesi uusi tiketti. <br>
+•2. Valitse taustaväriksi sininen ja kirjoita _Add a heading_ -kenttään "Lappu 1"<br>
+•3. Luo tiketti valitsemalla _Create_. <br>
+•4. Valitse _Create ticket_ luodaksesi toinen tiketti.<br>
+•5. Valitse taustaväriksi sininen ja kirjoita _Add a heading_ -kenttään "Lappu 2" <br>
 •6. Press Play<br>
 •7. jump to 4 several time (<10) <br>
 •8. Listen song to the end<br>
