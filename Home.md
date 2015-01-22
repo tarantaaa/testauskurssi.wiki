@@ -1,0 +1,1 @@
+Tänne omat harjoitukset testauskurssille.
