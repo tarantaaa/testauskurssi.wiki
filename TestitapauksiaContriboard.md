@@ -39,9 +39,9 @@ Contriboardista muutamia testejä, joissa 10 askelta
 10. Poistu taulusta valitsemalla _Boards_. <br>
 
 •End State:<br>
-•IFDK Kit in main screen mode<br>
+•Contriboardin Taulu-valikko.<br>
 
-•If Pause is working result is PASS. If Pause mode failed result is FAIL<br>
+•Jos useamman tiketin luonti onnistuu PASS. Jos tikettien luonti ei onnistu FAIL<br>
 
 ***
 •Test Case Name: <br>
