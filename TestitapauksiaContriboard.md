@@ -11,9 +11,9 @@ Contriboardista muutamia testejä, joissa 10 askelta
 
 ***
 •Test Case Name: <br>
-•Test Case Id: <br>
-•Test Case owner/writer: <br>
-•Date <br>
+•Test Case Id: 001<br>
+•Test Case owner/writer: Tarleena Marttila<br>
+•Date 22.1.2015<br>
 •comments <br>
 
 •Verify drum track player pause mode functionality. <br>
@@ -21,8 +21,8 @@ Contriboardista muutamia testejä, joissa 10 askelta
 •Test should be done using android emulator environment and using your hands, ears and eyes” <br>
 
 •Pre State: <br>
-•Android emulator is running <br>
-•Release X is installed on emulator <br>
+•Käyttäjä on kirjautunut sisään Contriboardiin. <br>
+•<br>
 
 •Test Case Steps:<br>
 •1. Open drum kit player application <br>
