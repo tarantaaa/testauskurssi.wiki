@@ -16,7 +16,7 @@ Contriboardista muutamia testejä, joissa 10 askelta
 •Date 22.1.2015<br>
 •comments <br>
 
-•Tikettien asettaminen päällekkäiseen slottiin tauluun. <br>
+•Useamma tiketin luominen. <br>
 •Testi suoritetaan käyttäen Firefox Mozilla 35.0 internet-selainta.<br>
 
 •Pre State: <br>
@@ -32,9 +32,9 @@ Contriboardista muutamia testejä, joissa 10 askelta
 •3. Luo tiketti valitsemalla _Create_. <br>
 •4. Valitse _Create ticket_ luodaksesi toinen tiketti.<br>
 •5. Valitse taustaväriksi sininen ja kirjoita _Add a heading_ -kenttään "Lappu 2" <br>
-•6. Press Play<br>
-•7. jump to 4 several time (<10) <br>
-•8. Listen song to the end<br>
+•6. Luo tiketti valitsemalla _Create_. <br>
+•7. Valitse _Create ticket_ luodaksesi kolmas tiketti.<br>
+•8. Valitse taustaväriksi sininen ja kirjoita _Add a heading_ -kenttään "Lappu 3" <br>
 •9. Exit player using ”exit button”<br>
 
 •End State:<br>
