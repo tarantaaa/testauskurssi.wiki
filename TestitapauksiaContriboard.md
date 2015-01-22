@@ -35,7 +35,8 @@ Contriboardista muutamia testejä, joissa 10 askelta
 •6. Luo tiketti valitsemalla _Create_. <br>
 •7. Valitse _Create ticket_ luodaksesi kolmas tiketti.<br>
 •8. Valitse taustaväriksi sininen ja kirjoita _Add a heading_ -kenttään "Lappu 3" <br>
-•9. Exit player using ”exit button”<br>
+•9. Luo tiketti valitsemalla _Create_.<br>
+•10. Poistu taulusta valitsemalla _Boards_. <br>
 
 •End State:<br>
 •IFDK Kit in main screen mode<br>
