@@ -10,7 +10,7 @@ Contriboardista muutamia testejä, joissa 10 askelta
 
 
 ***
-•Test Case Name: <br>
+•Test Case Name: Tikettien luominen<br>
 •Test Case Id: 001<br>
 •Test Case owner/writer: Tarleena Marttila<br>
 •Date 22.1.2015<br>
@@ -44,32 +44,31 @@ Contriboardista muutamia testejä, joissa 10 askelta
 •Jos useamman tiketin luonti onnistuu PASS. Jos tikettien luonti ei onnistu FAIL<br>
 
 ***
-•Test Case Name: <br>
-•Test Case Id: <br>
-•Test Case owner/writer: <br>
-•Date <br>
-•comments <br>
+•Test Case Name: Saman otsikon tikettien luominen<br>
+•Test Case Id: 002<br>
+•Test Case owner/writer: Tarleena Marttila<br>
+•Date 22.1.2015<br>
+•Perustoiminnan testaus. <br>
 
-•Verify drum track player pause mode functionality. <br>
-•Do this with IFDK software release X and playing song ”Show must go on by Freddy Mercury” <br>
-•Test should be done using android emulator environment and using your hands, ears and eyes” <br>
+•Useamma saman otsikkoisen tiketin luominen. <br>
+•Testi suoritetaan käyttäen Firefox Mozilla 35.0 internet-selainta.<br>
 
 •Pre State: <br>
-•Android emulator is running <br>
-•Release X is installed on emulator <br>
+•Käyttäjä on kirjautunut sisään Contriboardiin. <br>
+•Käyttäjä on luonut uuden taulun -Testitaulu. <br>
+•Käyttäjä on siirtynyt tarkastelemaan Testitaulu-taulua. <br>
+•Contriboardin kielivalintana englanti. <br>
+•Internet-selaimena Firefox Mozilla 35.0. <br>
+
 
 •Test Case Steps:<br>
-•1. Open drum kit player application <br>
-•2. Select song ”Show must go on”<br>
-•3. Start to play<br>
-•4. Press Pause and check song is paused <br>
-•5. Check memory usage from system application <br>
-•6. Press Play<br>
-•7. jump to 4 several time (<10) <br>
-•8. Listen song to the end<br>
-•9. Exit player using ”exit button”<br>
+1. Valitse _Create ticket_ luodaksesi uusi tiketti. <br>
+2. Valitse taustaväriksi sininen ja kirjoita _Add a heading_ -kenttään "Lappu 1"<br>
+3. Luo tiketti valitsemalla _Create_. <br>
+4. Toista kohdat 1.-3. vielä kaksi kertaa.<br>
+5. Poistu taulusta valitsemalla _Boards_. <br>
 
 •End State:<br>
-•IFDK Kit in main screen mode<br>
+•Contriboardin Taulu-valikko.<br>
 
-•If Pause is working result is PASS. If Pause mode failed result is FAIL<br>
+•Jos useamman tiketin luonti onnistuu PASS. Jos tikettien luonti ei onnistu FAIL<br>
